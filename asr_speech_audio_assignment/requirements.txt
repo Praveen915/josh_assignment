@@ -1,0 +1,14 @@
+transformers>=4.38
+datasets>=2.18
+evaluate>=0.4
+jiwer>=3.0
+torch
+torchaudio
+librosa
+soundfile
+numpy
+pandas
+requests>=2.31
+tqdm
+regex
+
